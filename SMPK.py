@@ -44,6 +44,7 @@ class JadwalShift:
 
 # --- Contoh Penggunaan ---
 
+
 # 1. Inisialisasi Sistem
 sistem_shift = JadwalShift()
 
