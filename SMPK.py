@@ -8,6 +8,7 @@ class Karyawan:
         self.nama = nama
 
 
+
 class JadwalShift:
     def __init__(self):
         self.data_jadwal = {}
