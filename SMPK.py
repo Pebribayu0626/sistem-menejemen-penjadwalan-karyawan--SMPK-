@@ -32,6 +32,7 @@ class JadwalShift:
         print(f"✅ Jadwal berhasil ditambahkan: {karyawan.nama} -> {tipe_shift} ({tanggal})")
 
 
+
     def lihat_jadwal(self, tanggal):
         print(f"\n--- Jadwal Karyawan Tanggal: {tanggal} ---")
         if tanggal in self.data_jadwal:
