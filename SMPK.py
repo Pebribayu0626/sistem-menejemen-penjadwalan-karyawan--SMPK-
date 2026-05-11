@@ -22,6 +22,7 @@ class JadwalShift:
         if tanggal not in self.data_jadwal:
             self.data_jadwal[tanggal] = []
         
+        
         entry = {
             "id": karyawan.id_karyawan,
             "nama": karyawan.nama,
