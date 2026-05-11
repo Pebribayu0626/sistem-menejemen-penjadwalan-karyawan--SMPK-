@@ -47,6 +47,7 @@ karyawan1 = Karyawan("EMP001", "Andi")
 karyawan2 = Karyawan("EMP002", "Budi")
 karyawan3 = Karyawan("EMP003", "Siti")
 
+
 # 3. Input Jadwal
 sistem_shift.tambah_shift(karyawan1, "2026-10-27", "Pagi")
 sistem_shift.tambah_shift(karyawan2, "2026-10-27", "Siang")
