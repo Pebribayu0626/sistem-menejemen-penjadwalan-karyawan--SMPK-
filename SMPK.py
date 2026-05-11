@@ -35,6 +35,7 @@ class JadwalShift:
         else:
             print("Tidak ada jadwal untuk tanggal ini.")
 
+
 # --- Contoh Penggunaan ---
 
 # 1. Inisialisasi Sistem
