@@ -50,6 +50,8 @@ sistem_shift = JadwalShift()
 
 
 
+
+
 # 2. Buat Data Karyawan
 karyawan1 = Karyawan("EMP001", "Andi")
 karyawan2 = Karyawan("EMP002", "Budi")
