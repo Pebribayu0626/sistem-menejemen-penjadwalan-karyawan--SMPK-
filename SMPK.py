@@ -22,7 +22,7 @@ class JadwalShift:
         if tanggal not in self.data_jadwal:
             self.data_jadwal[tanggal] = []
         
-        
+
         entry = {
             "id": karyawan.id_karyawan,
             "nama": karyawan.nama,
@@ -30,6 +30,7 @@ class JadwalShift:
         }
         self.data_jadwal[tanggal].append(entry)
         print(f"✅ Jadwal berhasil ditambahkan: {karyawan.nama} -> {tipe_shift} ({tanggal})")
+
 
     def lihat_jadwal(self, tanggal):
         print(f"\n--- Jadwal Karyawan Tanggal: {tanggal} ---")
