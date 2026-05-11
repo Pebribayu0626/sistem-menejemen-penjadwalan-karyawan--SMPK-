@@ -6,6 +6,7 @@ class Karyawan:
         self.id_karyawan = id_karyawan
         self.nama = nama
 
+
 class JadwalShift:
     def __init__(self):
         self.data_jadwal = {}
