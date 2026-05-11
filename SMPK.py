@@ -1,5 +1,6 @@
 import datetime
 
+
 class Karyawan:
     def __init__(self, id_karyawan, nama):
         self.id_karyawan = id_karyawan
